@@ -1,0 +1,11 @@
+[package]
+name = "rust-demonzz1-events-bot"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+colored = "3"
+serde = { version = "1", features = ["derive"] }
+tokio = { version = "1.53.1", features = ["rt-multi-thread", "macros", "signal"] }
+toml = "1.1.4"
+twitch-irc = "6.1.1"

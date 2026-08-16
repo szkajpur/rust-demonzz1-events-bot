@@ -1,0 +1,9 @@
+/target
+/config.toml
+
+# IDE / editor
+.idea/
+.vscode/
+
+# OS
+.DS_Store
